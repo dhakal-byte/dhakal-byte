@@ -1,7 +1,7 @@
 <!-- PROFILE HEADER -->
 
-<h1 align="center">Hi 👋 I'm Shirish Dhakal</h1>
-<h3 align="center">🚀 Aspiring  a | 🔐 Cybersecurity Enthusiast | 🧠 Problem Solver</h3>
+<h1 align="center">Hi 👋 I'm Shirish  Sharma Dhakal</h1>
+<h3 align="center">🚀 Aspiring a worthy learner  | 🔐 Cybersecurity Enthusiast | 🧠 Problem Solver</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&width=500&lines=Python+Developer;Cybersecurity+Learner;Future+IOE+Engineer;Building+Cool+Projects" />
